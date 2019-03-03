@@ -13,8 +13,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |GitHub
-|Scarecrow
-|
+| colspan="2" |Scarecrow
 |hosting for version control
 |-
 |ius
@@ -24,8 +23,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |Referata
-|Safari
-|
+| colspan="2" |Safari
 |semantic wiki database hosting
 |-
 |sanctum
@@ -35,8 +33,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |FANDOM
-|Kranditri
-|
+| colspan="2" |Kranditri
 |wiki hosting service
 |-
 |nomen
@@ -46,8 +43,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |Wikipedia
-|Tributary
-|
+| colspan="2" |Tributary
 |wiki-based encyclopedia
 |-
 |factum
@@ -57,7 +53,6 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |bows & arrows
-|Kapidhvaja
-|
+| colspan="2" |Kapidhvaja
 |
 |}
