@@ -11,32 +11,30 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |
 |
 |-
+|ius
 |
+| colspan="2" |fictionalization of Christianity
+|-
+|
+|GitHub
+|
+|hosting for version control
+|-
+|&nbsp;
 |
 |
 |
 |-
+|sanctum
 |
-|
-|
-|
+| colspan="2" |Michaelian work on Urantia
 |-
 |
+|Referata
 |
-|
-|
+|semantic wiki database hosting
 |-
-|
-|
-|
-|
-|-
-|
-|
-|
-|
-|-
-|
+|&nbsp;
 |
 |
 |
