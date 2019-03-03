@@ -35,7 +35,8 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |FANDOM
-| colspan="2" |[[Kranditri]]
+|[https://kranditri.fandom.com/wiki/Kranditri_Wiki Kranditri]
+|
 |entertainment news wiki hosting service
 |-
 |nomen
@@ -45,7 +46,8 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |Wikipedia
-| colspan="2" |[[Tributary]]
+|[https://en.wikipedia.org/wiki/Tributary_(disambiguation) Tributary]
+|
 |wiki-based encyclopedia
 |-
 |factum
@@ -55,6 +57,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |bows & arrows
-| colspan="2" |[[Kapidhvaja]]
+|[https://www.pf-db.com/index.php?concert_id=15432&bootleg_id=21015 Kapidhvaja]
+|
 |Blue Öyster Cult in Honolulu
 |}
