@@ -7,58 +7,38 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 !
 |-
 |
+|GitHub
 |
-|
-|
+|hosting for version control
 |-
 |ius
 |
 | colspan="2" |fictionalization of Christianity
 |-
 |
-|GitHub
+|Referata
 |
-|hosting for version control
-|-
-|&nbsp;
-|
-|
-|
+|semantic wiki database hosting
 |-
 |sanctum
 |
 | colspan="2" |Michaelian work on Urantia
 |-
 |
-|Referata
+|FANDOM
 |
-|semantic wiki database hosting
-|-
-|&nbsp;
-|
-|
-|
+|wiki hosting service
 |-
 |nomen
 |
 | colspan="2" |Agneyist reparation with Indra
 |-
 |
-|FANDOM
+|Wikipedia
 |
-|wiki hosting service
-|-
-|&nbsp;
-|
-|
-|
+|wiki-based encyclopedia
 |-
 |factum
 |
 | colspan="2" |late-Piscean American nativity
-|-
-|
-|Wikipedia
-|
-|wiki-based encyclopedia
 |}
