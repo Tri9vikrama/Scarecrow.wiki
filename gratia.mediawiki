@@ -18,7 +18,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |GitHub
-|[https://github.com/Tri9vikrama/Scarecrow Scarecrow]
+|[https://github.com/Tri9vikrama/Scarecrow Scarecrow] and [https://tri9vikrama.github.io/Scarecrow/ Scarecrow]
 |hosting for version control
 |[[Scarecrow]]
 |-
