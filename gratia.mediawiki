@@ -1,1 +1,33 @@
-I think '''gratia''' is the vocabuli (?) nomen for this site’s purpose.
+I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am deriving this site’s purpose. Here's my sense of it, in tabular form:
+
+{| class="wikitable" align="center" style="text-align: center"
+!
+!
+!
+!
+|-
+|factum
+|
+| colspan="2" |late-Piscean American nativity
+|
+|-
+|
+|Wikipedia
+|
+|wiki-based encyclopedia
+|-
+|&nbsp;
+|
+|
+|
+|-
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|}
