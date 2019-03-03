@@ -4,13 +4,12 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 !vocabulum
 !
 !
-!purpose
-!
+! colspan="2" |purpose of work
 |-
 !
 ! colspan="2" |medium & own expression
 !
-!presentation
+!type of medium
 |-
 |gratia
 |
