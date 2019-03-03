@@ -13,7 +13,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |GitHub
-| colspan="2" |[https://github.com/Tri9vikrama/Scarecrow Scarecrow]
+| colspan="2" |[[Scarecrow]]
 |hosting for version control
 |-
 |ius
