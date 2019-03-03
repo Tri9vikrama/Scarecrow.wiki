@@ -24,7 +24,8 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |Referata
-| colspan="2" |[[Safari]]
+|[http://shafar.referata.com/wiki/Main_Page Safari]
+|
 |semantic wiki database hosting
 |-
 |sanctum
