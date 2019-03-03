@@ -9,7 +9,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 !
 ! colspan="2" |medium & own expression
 !type of medium
-!
+!this wiki
 |-
 |gratia
 |
@@ -20,7 +20,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |GitHub
 |[https://github.com/Tri9vikrama/Scarecrow Scarecrow]
 |hosting for version control
-|
+|[[Scarecrow]]
 |-
 |ius
 |
@@ -31,7 +31,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |Referata
 |[http://shafar.referata.com/wiki/Main_Page Safari]
 |semantic wiki database hosting
-|
+|[[Safari]]
 |-
 |sanctum
 |
@@ -42,7 +42,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |FANDOM
 |[https://kranditri.fandom.com/wiki/Kranditri_Wiki Kranditri]
 |entertainment news wiki hosting service
-|
+|[[Kranditri]]
 |-
 |nomen
 |
@@ -53,7 +53,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |Wikipedia
 |[https://en.wikipedia.org/wiki/Tributary_(disambiguation) Tributary]
 |wiki-based encyclopedia
-|
+|[[Tributary]]
 |-
 |factum
 |
@@ -64,5 +64,5 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |bows & arrows
 |[https://www.pf-db.com/index.php?concert_id=15432&bootleg_id=21015 Kapidhvaja]
 |Blue Öyster Cult in Honolulu
-|
+|[[Kapidhvaja]]
 |}
