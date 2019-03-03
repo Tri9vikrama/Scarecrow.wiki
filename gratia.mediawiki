@@ -46,7 +46,7 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |-
 |
 |Wikipedia
-|
+|Tributary
 |
 |wiki-based encyclopedia
 |-
@@ -54,4 +54,10 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 |
 |
 | colspan="2" |late-Piscean American nativity
+|-
+|
+|
+|Kapidhvaja
+|
+|
 |}
