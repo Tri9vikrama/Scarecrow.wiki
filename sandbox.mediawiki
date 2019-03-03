@@ -1,1 +1,1 @@
-this is a [test](http://scarecrow.referata.com/wiki/Kranditri_vocabularium)
+this is a [http://scarecrow.referata.com/wiki/Kranditri_vocabularium test]
