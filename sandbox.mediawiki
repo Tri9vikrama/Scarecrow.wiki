@@ -1,1 +1,5 @@
-this is a [http://scarecrow.referata.com/wiki/Kranditri_vocabularium test]
+{|
+!test
+|-
+|this is a [http://scarecrow.referata.com/wiki/Kranditri_vocabularium test]
+|}
