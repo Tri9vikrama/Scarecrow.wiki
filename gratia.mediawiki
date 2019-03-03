@@ -6,6 +6,11 @@ I think '''gratia''' is the vocabuli (?) nomen for that quality from which I am 
 !purpose
 !presentation
 |-
+!vocabulum
+! colspan="2" |medium
+!purpose
+!presentation
+|-
 |gratia
 |
 |
