@@ -3,7 +3,13 @@ this attempts to consolidate and organize my work
 = here =
 
 = Scarecrow @ Referata =
-[http://scarecrow.referata.com/wiki/User_talk:Tri9vikrama same] basic page address as this one - here's what it looked like before I consolidated it into this one:
+[http://scarecrow.referata.com/wiki/User_talk:Tri9vikrama same] basic page address as this one
+
+I'll leave it blank for now, while I work on this consolidation
+
+----
+
+here's what it looked like before I consolidated it into this one:
 
 This blog and [https://github.com/idempotent-schema/Scarecrow/wiki/Idempotent-Schema this] wiki page are where I'm at now.
 
